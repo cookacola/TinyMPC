@@ -1,5 +1,6 @@
 add_library(tinympcstatic STATIC
     admm.cpp
+    model_cache_grid.cpp
     tiny_api.cpp
     codegen.cpp
     rho_benchmark.cpp
@@ -21,6 +22,8 @@ list( APPEND EMBEDDED_FILES
       "${CMAKE_CURRENT_SOURCE_DIR}/admm.hpp"
       "${CMAKE_CURRENT_SOURCE_DIR}/tiny_api.cpp"
       "${CMAKE_CURRENT_SOURCE_DIR}/tiny_api.hpp"
+      "${CMAKE_CURRENT_SOURCE_DIR}/model_cache_grid.cpp"
+      "${CMAKE_CURRENT_SOURCE_DIR}/model_cache_grid.hpp"
       "${CMAKE_CURRENT_SOURCE_DIR}/types.hpp"
       "${CMAKE_CURRENT_SOURCE_DIR}/tiny_api_constants.hpp" )
 

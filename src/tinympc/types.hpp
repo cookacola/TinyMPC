@@ -12,7 +12,11 @@ using namespace Eigen;
 extern "C" {
 #endif
 
-typedef double tinytype;  // should be double if you want to generate code
+#ifdef TINY_USE_FLOAT
+typedef float tinytype;
+#else
+typedef double tinytype;  // default double for offline generation
+#endif
 typedef Matrix<tinytype, Dynamic, Dynamic> tinyMatrix;
 typedef Matrix<tinytype, Dynamic, 1> tinyVector;
 
