@@ -112,3 +112,7 @@ An earlier version (not optimized) which can deal with nonlinear dynamics (e.g.,
 
 ## Funding Acknowledgement
 This material is based upon work supported by the National Science Foundation (under Award [2411369](https://www.nsf.gov/awardsearch/show-award/?AWD_ID=2411369)). Any opinions, findings, conclusions, or recommendations expressed in this material are those of the authors and do not necessarily reflect those of the funding organizations.
+
+## Adaptive dynamics branch
+
+See the [implementation guide and offline tests](ADAPTIVE_DYNAMICS.md) for the mass grid, learned dynamics, time-varying solver and Crazyflie integration.
